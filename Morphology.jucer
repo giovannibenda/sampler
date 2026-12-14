@@ -3,7 +3,7 @@
 <JUCERPROJECT id="zCJg8h" name="Morphology" projectType="audioplug" useAppConfig="0"
               addUsingNamespaceToJuceHeader="0" displaySplashScreen="1" jucerFormatVersion="1"
               companyName="Giovanni Benda" companyCopyright="Giovanni Benda"
-              companyEmail="giovanni.benda@studenti.consmilano.it" pluginCharacteristicsValue="pluginIsSynth,pluginProducesMidiOut,pluginWantsMidiIn"
+              companyEmail="azsusynths@gmail.com" pluginCharacteristicsValue="pluginIsSynth,pluginProducesMidiOut,pluginWantsMidiIn"
               pluginVST3Category="Sampler">
   <MAINGROUP id="BppsWx" name="Morphology">
     <GROUP id="{CD6DA16F-EBC8-79F2-C49D-2F2A261A3580}" name="Source">
@@ -19,7 +19,7 @@
       <FILE id="R0ZaCQ" name="LOGO_MORPHOLOGY.png" compile="0" resource="1"
             file="Resources/LOGO_MORPHOLOGY.png"/>
       <FILE id="uDcHyr" name="icona_morphology.jpg" compile="0" resource="1"
-            file="../../../../Desktop/TESI/icona_morphology.jpg"/>
+            file="Resources/icona_morphology.jpg"/>
     </GROUP>
   </MAINGROUP>
   <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_VST3_CAN_REPLACE_VST2="0"/>
